@@ -1,12 +1,10 @@
-# Skipriser 2026-11-30
+# Skipriser 2026-12-01
 
 230 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
 ## Endringer siden sist
 
-| ★ | Produkt | Type | Butikk | Pris nå | Førpris | Rabatt | Laveste sett | Merknad |
-|---|---|---|---|---|---|---|---|---|
-|  | [Salomon Pro Combi](https://www.milslukern.no/salomon-67-pro-combi-p30275/dark-navy-black-process-blue-46-v180168) | kombi | Milslukern | **1 799 kr** | 3 599 kr | −50 % | 1 799 kr | nytt tilbud, sjekk størrelse selv |
+_Ingen._
 
 ## Skisko, str. 45 – på tilbud nå
 
@@ -16,14 +14,12 @@
 | ★ | [Atomic Pro C1 klassisk sko](https://www.milslukern.no/atomic-437-pro-c1-klassisk-sko-p27564/no-color-42-2-3-v160411) | klassisk | Milslukern | **1 199 kr** | 2 399 kr | −50 % | 1 199 kr | sjekk størrelse selv |
 |  | [Salomon Pro Combi](https://www.milslukern.no/salomon-67-pro-combi-p30275/dark-navy-black-process-blue-46-v180168) | kombi | Milslukern | **1 799 kr** | 3 599 kr | −50 % | 1 799 kr | sjekk størrelse selv |
 |  | [Madshus XC Boots Race Pro Classic, langrennsstøvel](https://www.xxl.no/madshus-xc-boots-race-pro-classic-langrennsstovel-svart/p/1286391_1_Style) | klassisk | XXL | **1 999 kr** | 4 000 kr | −50 % | 1 999 kr | Svart |
-|  | [Salomon Rs10 Ebony / White / Process Blue-X](https://www.fjellsport.no/merker/salomon/salomon-rs10-ebony-white-process-blue-x-FS556418) | skøyte | Fjellsport | **2 699 kr** | 4 700 kr | −43 % | 2 699 kr | sjekk størrelse selv |
 |  | [Salomon S/Race Skiathlon BOA®](https://www.milslukern.no/salomon-67-s-race-skiathlon-boa-p29183/black-race-blue-38-2-3-v171749) | kombi | Milslukern | **4 319 kr** | 7 199 kr | −40 % | 4 319 kr | sjekk størrelse selv |
 |  | [Salomon S/Race Skiathlon BOA®](https://www.milslukern.no/salomon-67-s-race-skiathlon-boa-p29183/black-race-blue-38-2-3-v171749) | kombi | Milslukern | **4 319 kr** | 7 199 kr | −40 % | 4 319 kr | sjekk størrelse selv |
 |  | [Salomon S/Race Skate BOA](https://www.milslukern.no/salomon-67-s-race-skate-boa-p27343/black-race-blue-40-v159242) | skøyte | Milslukern | **4 319 kr** | 7 199 kr | −40 % | 4 319 kr | sjekk størrelse selv |
 |  | [Fischer Speedmax 7 Classic](https://www.milslukern.no/fischer-52-speedmax-7-classic-p29798/multicolour-46-v177008) | klassisk | Milslukern | **3 199 kr** | 4 999 kr | −36 % | 3 199 kr | sjekk størrelse selv, Gul/Svart |
 |  | [Rossignol XC Boots X-8 Classic, klassisk langrennsstøvel](https://www.xxl.no/rossignol-xc-boots-x-8-classic-klassisk-langrennsstovel-flerfarget/p/1221201_1_Style) | klassisk | XXL | **1 249 kr** | 1 749 kr | −29 % | 1 249 kr | Flerfarget |
 |  | [Fischer XC TOURING](https://www.milslukern.no/fischer-52-xc-touring-p32734/multicolour-41-v195651) | klassisk | Milslukern | **1 299 kr** | 1 799 kr | −28 % | 1 299 kr | sjekk størrelse selv |
-|  | [Alpina Skisko Action Cl Black](https://www.fjellsport.no/merker/alpina/alpina-skisko-action-cl-black-FS571397) | klassisk | Fjellsport | **2 199 kr** | 2 999 kr | −27 % | 2 199 kr | sjekk størrelse selv |
 |  | [Rossignol X-Ium Wcs Classic](https://www.intersport.no/rossignol-x-ium-wcs-classic-unisex-rin0070) | klassisk | Intersport | **3 750 kr** | 5 000 kr | −25 % | 3 750 kr | medlemspris |
 |  | [Rossignol X-Ium Wcs Skate](https://www.intersport.no/rossignol-x-ium-wcs-skate-unisex-rin0060) | skøyte | Intersport | **4 875 kr** | 6 500 kr | −25 % | 4 875 kr | medlemspris |
 
@@ -47,8 +43,8 @@
 |  | [Salomon Escape Rc Prolink](https://www.sport1.no/salomon-escape-rc-prolink-black-unisex-l47030700) | klassisk | Sport 1 | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [Fischer Xc Touring](https://www.intersport.no/fischer-xc-touring-multicolour-unisex-s21625) | klassisk | Intersport | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [Salomon Escape RC Prolink langrennssko](https://www.intersport.no/salomon-escape-rc-prolink-langrennssko-black-unisex-l47030700) | klassisk | Intersport | **1 800 kr** |  |  | 1 800 kr |  |
-|  | [Alpina Skisko T 10 Tur](https://www.sport1.no/alpina-skisko-t-10-tur-sortrod-unisex-al5357) | klassisk | Sport 1 | **1 999 kr** |  |  | 1 999 kr |  |
 |  | [Alpina T 10](https://www.sport1.no/alpina-t-10-blackred-unisex-al54341k) | klassisk | Sport 1 | **1 999 kr** |  |  | 1 999 kr |  |
+|  | [Alpina Skisko T 10 Tur](https://www.sport1.no/alpina-skisko-t-10-tur-sortrod-unisex-al5357) | klassisk | Sport 1 | **1 999 kr** |  |  | 1 999 kr |  |
 |  | [Rossignol XC Boots X-7 Classic 25/26, langrennsko, unisex](https://www.xxl.no/rossignol-xc-boots-x-7-classic-25-26-langrennsko-unisex/p/1243419_1_Style) | klassisk | XXL | **2 049 kr** |  |  | 2 049 kr |  |
 |  | [Fischer Xc Comfort Pro](https://www.sport1.no/fischer-xc-comfort-pro-multicolour-unisex-s20723) | klassisk | Sport 1 | **2 300 kr** |  |  | 2 300 kr |  |
 |  | [Fischer Xc Comfort Pro](https://www.intersport.no/fischer-xc-comfort-pro-multicolour-unisex-s20723) | klassisk | Intersport | **2 300 kr** |  |  | 2 300 kr |  |
@@ -69,6 +65,7 @@
 |  | [Alpina Skisko Action CL](https://www.sport1.no/alpina-skisko-action-cl-black-unisex-al54391k) | klassisk | Sport 1 | **2 999 kr** |  |  | 2 999 kr |  |
 |  | [Alpina Skisko Action CL](https://www.intersport.no/alpina-skisko-action-cl-black-unisex-al54391k) | klassisk | Intersport | **2 999 kr** |  |  | 2 999 kr |  |
 |  | [Madshus Pulse BOA® CLASSIC](https://www.intersport.no/madshus-pulse-boar-classic-tbd-unisex-md251340) | klassisk | Intersport | **2 999 kr** |  |  | 2 999 kr |  |
+|  | [Alpina Skisko Action Cl Black](https://www.fjellsport.no/merker/alpina/alpina-skisko-action-cl-black-FS571397) | klassisk | Fjellsport | **2 999 kr** |  |  | 2 199 kr | sjekk størrelse selv |
 |  | [Salomon RC9 Nocturne Prolink langrennstøvler](https://www.intersport.no/salomon-rc9-nocturne-prolink-langrennstovler-blackprocess-blue-herre-l41159000) | klassisk | Intersport | **3 100 kr** |  |  | 3 100 kr |  |
 |  | [Alpina Racing Classic Boots 25/26, klassisk langrennsstøvel](https://www.xxl.no/alpina-racing-classic-boots-25-26-klassisk-langrennsstovel-svart/p/1232547_1_Style) | klassisk | XXL | **3 199 kr** |  |  | 3 199 kr | Svart |
 |  | [Salomon R Prolink Ebony / Silver C](https://www.fjellsport.no/merker/salomon/salomon-r-prolink-ebony-silver-c-FS556420) | klassisk | Fjellsport | **3 200 kr** |  |  | 3 200 kr | sjekk størrelse selv |
@@ -141,6 +138,7 @@
 |  | [Salomon RS8 Prolink skøytestøvler skisko skøyting](https://www.intersport.no/salomon-rs8-prolink-skoytestovler-skisko-skoyting-dark-navyblackprocess-blue-herre-l47029800) | skøyte | Intersport | **4 200 kr** |  |  | 4 200 kr |  |
 |  | [Salomon Men's RS8 Prolink Dark Navy/Black/Process Blue](https://www.fjellsport.no/merker/salomon/salomon-rs8-prolink-dark-navy-black-process-blue-223079) | skøyte | Fjellsport | **4 200 kr** |  |  | 4 200 kr | sjekk størrelse selv |
 |  | [Fischer RC5 Skate](https://www.milslukern.no/fischer-52-rc5-skate-p33179/multicolour-38-v198857) | skøyte | Milslukern | **4 299 kr** |  |  | 3 224 kr | sjekk størrelse selv |
+|  | [Salomon Rs10 Ebony / White / Process Blue-X](https://www.fjellsport.no/merker/salomon/salomon-rs10-ebony-white-process-blue-x-FS556418) | skøyte | Fjellsport | **4 700 kr** |  |  | 2 699 kr | sjekk størrelse selv |
 |  | [Madshus Pulse BOA® SKATE](https://www.milslukern.no/madshus-54-pulse-boa-skate-p30301/tbd-38-v180347) | skøyte | Milslukern | **4 799 kr** |  |  | 3 599 kr | sjekk størrelse selv |
 |  | [Fischer Rc5 Skate Boa](https://www.sport1.no/fischer-rc5-skate-boa-multicolour-unisex-s15226) | skøyte | Sport 1 | **4 800 kr** |  |  | 4 800 kr |  |
 |  | [Fischer Rc5 Skate Boa](https://www.intersport.no/fischer-rc5-skate-boa-multicolour-unisex-s15226) | skøyte | Intersport | **4 800 kr** |  |  | 4 800 kr |  |
@@ -175,17 +173,12 @@
 | ★ | Produkt | Type | Butikk | Pris nå | Førpris | Rabatt | Laveste sett | Merknad |
 |---|---|---|---|---|---|---|---|---|
 |  | [Mckinley Vision 6.0 langrennsstaver](https://www.intersport.no/mckinley-vision-60-langrennsstaver-blackwhiteyellow-unisex-410414) | stav | Intersport | **299 kr** | 799 kr | −63 % | 299 kr |  |
-|  | [Swix Infinity Sonic Alu Pole Black Nocolor](https://www.fjellsport.no/merker/swix/swix-infinity-sonic-alu-pole-black-nocolor-FS767082) | stav | Fjellsport | **359 kr** | 600 kr | −40 % | 359 kr | sjekk størrelse selv |
 |  | [Leki XTA Track Anthracite](https://www.fjellsport.no/merker/leki/leki-xta-track-anthracite-FS689045) | stav | Fjellsport | **519 kr** | 799 kr | −35 % | 519 kr | sjekk størrelse selv |
 |  | [Swix XC Poles Dynamic D1 25/26, langrennsstav](https://www.xxl.no/swix-xc-poles-dynamic-d1-25-26-langrennsstav/p/1201134_1_Style) | stav | XXL | **299 kr** | 449 kr | −33 % | 299 kr |  |
-|  | [Leki Xta Tour Anthracite](https://www.fjellsport.no/merker/leki/leki-xta-tour-anthracite-510137) | stav | Fjellsport | **399 kr** | 599 kr | −33 % | 399 kr | sjekk størrelse selv |
 |  | [Leki CC 450 Black-Yellow](https://www.fjellsport.no/merker/leki/cc-450-black-yellow-413916) | stav | Fjellsport | **869 kr** | 1 299 kr | −33 % | 869 kr | sjekk størrelse selv |
 |  | [Leki Prc 750 Black](https://www.fjellsport.no/merker/leki/leki-prc-750-black-FS764911) | stav | Fjellsport | **1 289 kr** | 1 899 kr | −32 % | 1 289 kr | sjekk størrelse selv |
-|  | [Swix I2 Touring Pole White](https://www.fjellsport.no/merker/swix/swix-i2-touring-pole-white-FS640372) | stav | Fjellsport | **379 kr** | 550 kr | −31 % | 379 kr | sjekk størrelse selv |
-|  | [Swix Q4 Pole Black](https://www.fjellsport.no/merker/swix/swix-q4-pole-black-FS640381) | stav | Fjellsport | **1 189 kr** | 1 700 kr | −30 % | 1 189 kr | sjekk størrelse selv |
 |  | [Leki PRC 750 Neonpink-Neonyellow](https://www.fjellsport.no/merker/leki/prc-750-128251-FS413915) | stav | Fjellsport | **1 329 kr** | 1 899 kr | −30 % | 1 329 kr | sjekk størrelse selv |
 |  | [Swix Q2 Pole](https://www.milslukern.no/swix-29-q2-pole-p30298/white-135-v180312) | stav | Milslukern | **1 999 kr** | 2 799 kr | −29 % | 1 999 kr | sjekk størrelse selv, Hvit |
-| ★ | [Leki Hrc Marathon Tr Bright Red-violet-neonyellow](https://www.fjellsport.no/merker/leki/leki-hrc-marathon-tr-bright-red-violet-neonyellow-FS748525) | stav | Fjellsport | **2 219 kr** | 2 999 kr | −26 % | 2 219 kr | sjekk størrelse selv |
 |  | [Swix Q2 Pole](https://www.intersport.no/swix-q2-pole-white-unisex-xcq20-00) | stav | Intersport | **2 100 kr** | 2 800 kr | −25 % | 2 100 kr | medlemspris |
 |  | [Swix Q1 Pole](https://www.intersport.no/swix-q1-pole-white-unisex-xcq10-00) | stav | Intersport | **2 475 kr** | 3 300 kr | −25 % | 2 475 kr | medlemspris |
 | ★ | [Swix Triac 5.0 Pole](https://www.intersport.no/swix-triac-50-pole-red-unisex-xct50-00) | stav | Intersport | **3 675 kr** | 4 900 kr | −25 % | 3 675 kr | medlemspris |
@@ -202,8 +195,11 @@
 |  | [One Way Diamond 3](https://www.intersport.no/one-way-diamond-3-multicolour-unisex-oz43321) | stav | Intersport | **500 kr** |  |  | 500 kr |  |
 |  | [Swix Elite, Sonic Touring](https://www.sport1.no/swix-elite-sonic-touring-unisex-et111-01) | stav | Sport 1 | **549 kr** |  |  | 549 kr |  |
 |  | [Swix Elite Sonic Touring langrennstav](https://www.intersport.no/swix-elite-sonic-touring-langrennstav-unisex-et111-01) | stav | Intersport | **549 kr** |  |  | 549 kr |  |
+|  | [Swix I2 Touring Pole White](https://www.fjellsport.no/merker/swix/swix-i2-touring-pole-white-FS640372) | stav | Fjellsport | **550 kr** |  |  | 379 kr | sjekk størrelse selv |
 |  | [Leki XTA Tour](https://www.sport1.no/leki-xta-tour-blackgrey-unisex-65249131) | stav | Sport 1 | **599 kr** |  |  | 599 kr |  |
 |  | [Leki XTA Tour langrennssstaver](https://www.intersport.no/leki-xta-tour-langrennssstaver-blackgrey-unisex-65249131) | stav | Intersport | **599 kr** |  |  | 599 kr |  |
+|  | [Leki Xta Tour Anthracite](https://www.fjellsport.no/merker/leki/leki-xta-tour-anthracite-510137) | stav | Fjellsport | **599 kr** |  |  | 399 kr | sjekk størrelse selv |
+|  | [Swix Infinity Sonic Alu Pole Black Nocolor](https://www.fjellsport.no/merker/swix/swix-infinity-sonic-alu-pole-black-nocolor-FS767082) | stav | Fjellsport | **600 kr** |  |  | 359 kr | sjekk størrelse selv |
 | ★ | [Atomic Savor](https://www.sport1.no/atomic-savor-black-unisex-aj5005802) | stav | Sport 1 | **700 kr** |  |  | 700 kr |  |
 |  | [SkiGo XC Poles Trainer Comp/Carbon 25/26, langrennsstav](https://www.xxl.no/skigo-xc-poles-trainer-comp-carbon-25-26-langrennsstav-bla/p/1232850_1_Style) | stav | XXL | **720 kr** |  |  | 720 kr | Blå |
 |  | [One Way Diamond 1 Mag](https://www.sport1.no/one-way-diamond-1-mag-multicolour-unisex-oz43026) | stav | Sport 1 | **799 kr** |  |  | 799 kr |  |
@@ -233,6 +229,7 @@
 |  | [Fischer Speedpro](https://www.sport1.no/fischer-speedpro-multicolour-unisex-z42126) | stav | Sport 1 | **1 500 kr** |  |  | 1 500 kr |  |
 |  | [One Way Storm Xc Mag](https://www.sport1.no/one-way-storm-xc-mag-multicolour-unisex-oz48325) | stav | Sport 1 | **1 600 kr** |  |  | 1 600 kr |  |
 |  | [One Way Storm Xc Mag](https://www.intersport.no/one-way-storm-xc-mag-multicolour-unisex-oz48325) | stav | Intersport | **1 600 kr** |  |  | 1 600 kr |  |
+|  | [Swix Q4 Pole Black](https://www.fjellsport.no/merker/swix/swix-q4-pole-black-FS640381) | stav | Fjellsport | **1 700 kr** |  |  | 1 189 kr | sjekk størrelse selv |
 |  | [One Way Storm Pro](https://www.sport1.no/one-way-storm-pro-multicolour-unisex-oz48521) | stav | Sport 1 | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [Salomon Equipe Pro Click](https://www.sport1.no/salomon-equipe-pro-click-no-color-unisex-l49288000) | stav | Sport 1 | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [One Way Storm Pro](https://www.intersport.no/one-way-storm-pro-multicolour-unisex-oz48521) | stav | Intersport | **1 800 kr** |  |  | 1 800 kr |  |
@@ -250,6 +247,7 @@
 | ★ | [Atomic Redster Wc Qrs](https://www.sport1.no/atomic-redster-wc-qrs-red-tension-unisex-aj5005904) | stav | Sport 1 | **2 625 kr** |  |  | 2 625 kr |  |
 |  | [Swix Quantum 1](https://www.milslukern.no/swix-29-quantum-1-p18930/nc-1375-v102919) | stav | Milslukern | **2 799 kr** |  |  | 2 799 kr | sjekk størrelse selv |
 | ★ | [Atomic Redster Ultra Qrs](https://www.intersport.no/atomic-redster-ultra-qrs-red-tension-unisex-aj5005906) | stav | Intersport | **2 800 kr** |  |  | 2 800 kr |  |
+| ★ | [Leki Hrc Marathon Tr Bright Red-violet-neonyellow](https://www.fjellsport.no/merker/leki/leki-hrc-marathon-tr-bright-red-violet-neonyellow-FS748525) | stav | Fjellsport | **2 999 kr** |  |  | 2 219 kr | sjekk størrelse selv |
 |  | [Salomon S/Lab Equipe Click](https://www.sport1.no/salomon-slab-equipe-click-no-color-unisex-l49288300) | stav | Sport 1 | **3 000 kr** |  |  | 3 000 kr |  |
 |  | [One Way Storm 1](https://www.sport1.no/one-way-storm-1-multicolour-unisex-oz41024) | stav | Sport 1 | **3 300 kr** |  |  | 3 300 kr |  |
 |  | [Swix Triac 4.0 Aero Carbon Composite ( tidligere lengdestandard )](https://www.milslukern.no/swix-29-triac-4-0-aero-carbon-composite-tidligere-lengdestandard-p19343/nc-1350-v105988) | stav | Milslukern | **3 999 kr** |  |  | 3 999 kr | sjekk størrelse selv |
