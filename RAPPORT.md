@@ -1,6 +1,6 @@
-# Skipriser 2026-12-01
+# Skipriser 2026-12-03
 
-230 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
+231 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
 ## Endringer siden sist
 
@@ -19,7 +19,7 @@ _Ingen._
 |  | [Salomon S/Race Skate BOA](https://www.milslukern.no/salomon-67-s-race-skate-boa-p27343/black-race-blue-40-v159242) | skøyte | Milslukern | **4 319 kr** | 7 199 kr | −40 % | 4 319 kr | sjekk størrelse selv |
 |  | [Fischer Speedmax 7 Classic](https://www.milslukern.no/fischer-52-speedmax-7-classic-p29798/multicolour-46-v177008) | klassisk | Milslukern | **3 199 kr** | 4 999 kr | −36 % | 3 199 kr | sjekk størrelse selv, Gul/Svart |
 |  | [Rossignol XC Boots X-8 Classic, klassisk langrennsstøvel](https://www.xxl.no/rossignol-xc-boots-x-8-classic-klassisk-langrennsstovel-flerfarget/p/1221201_1_Style) | klassisk | XXL | **1 249 kr** | 1 749 kr | −29 % | 1 249 kr | Flerfarget |
-|  | [Fischer XC TOURING](https://www.milslukern.no/fischer-52-xc-touring-p32734/multicolour-41-v195651) | klassisk | Milslukern | **1 299 kr** | 1 799 kr | −28 % | 1 299 kr | sjekk størrelse selv |
+|  | [Fischer XC TOURING](https://www.milslukern.no/fischer-52-xc-touring-p32734/multicolour-36-v195646) | klassisk | Milslukern | **1 299 kr** | 1 799 kr | −28 % | 1 299 kr | sjekk størrelse selv |
 |  | [Rossignol X-Ium Wcs Classic](https://www.intersport.no/rossignol-x-ium-wcs-classic-unisex-rin0070) | klassisk | Intersport | **3 750 kr** | 5 000 kr | −25 % | 3 750 kr | medlemspris |
 |  | [Rossignol X-Ium Wcs Skate](https://www.intersport.no/rossignol-x-ium-wcs-skate-unisex-rin0060) | skøyte | Intersport | **4 875 kr** | 6 500 kr | −25 % | 4 875 kr | medlemspris |
 
@@ -43,8 +43,8 @@ _Ingen._
 |  | [Salomon Escape Rc Prolink](https://www.sport1.no/salomon-escape-rc-prolink-black-unisex-l47030700) | klassisk | Sport 1 | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [Fischer Xc Touring](https://www.intersport.no/fischer-xc-touring-multicolour-unisex-s21625) | klassisk | Intersport | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [Salomon Escape RC Prolink langrennssko](https://www.intersport.no/salomon-escape-rc-prolink-langrennssko-black-unisex-l47030700) | klassisk | Intersport | **1 800 kr** |  |  | 1 800 kr |  |
-|  | [Alpina T 10](https://www.sport1.no/alpina-t-10-blackred-unisex-al54341k) | klassisk | Sport 1 | **1 999 kr** |  |  | 1 999 kr |  |
 |  | [Alpina Skisko T 10 Tur](https://www.sport1.no/alpina-skisko-t-10-tur-sortrod-unisex-al5357) | klassisk | Sport 1 | **1 999 kr** |  |  | 1 999 kr |  |
+|  | [Alpina T 10](https://www.sport1.no/alpina-t-10-blackred-unisex-al54341k) | klassisk | Sport 1 | **1 999 kr** |  |  | 1 999 kr |  |
 |  | [Rossignol XC Boots X-7 Classic 25/26, langrennsko, unisex](https://www.xxl.no/rossignol-xc-boots-x-7-classic-25-26-langrennsko-unisex/p/1243419_1_Style) | klassisk | XXL | **2 049 kr** |  |  | 2 049 kr |  |
 |  | [Fischer Xc Comfort Pro](https://www.sport1.no/fischer-xc-comfort-pro-multicolour-unisex-s20723) | klassisk | Sport 1 | **2 300 kr** |  |  | 2 300 kr |  |
 |  | [Fischer Xc Comfort Pro](https://www.intersport.no/fischer-xc-comfort-pro-multicolour-unisex-s20723) | klassisk | Intersport | **2 300 kr** |  |  | 2 300 kr |  |
@@ -121,6 +121,7 @@ _Ingen._
 |  | [Fischer Speedmax 9 Skiathlon Boa](https://www.sport1.no/fischer-speedmax-9-skiathlon-boa-multicolour-unisex-s05525) | kombi | Sport 1 | **12 000 kr** |  |  | 9 000 kr |  |
 |  | [Madshus Race Pro Skate, skøytestøvel, unisex](https://www.xxl.no/madshus-race-pro-skate-skoytestovel-unisex-svart/p/1261875_1_Style) | skøyte | XXL | **1 449 kr** |  |  | 1 449 kr | Svart |
 |  | [Rossignol XC Boots X-7 Skate 25/26, skøytestøvel, unisex](https://www.xxl.no/rossignol-xc-boots-x-7-skate-25-26-skoytestovel-unisex/p/1243418_1_Style) | skøyte | XXL | **2 479 kr** |  |  | 2 479 kr |  |
+|  | [Rossignol XC Boots X-6 Skate 24/25, skøytestøvel](https://www.xxl.no/rossignol-xc-boots-x-6-skate-24-25-skoytestovel-flerfarget/p/1221208_1_Style) | skøyte | XXL | **2 699 kr** |  |  | 899 kr | Flerfarget |
 |  | [Madshus Endurace Skate](https://www.sport1.no/madshus-endurace-skate-black-unisex-n220400401) | skøyte | Sport 1 | **2 800 kr** |  |  | 2 800 kr |  |
 |  | [Madshus Endurace Skate](https://www.intersport.no/madshus-endurace-skate-black-unisex-n220400401) | skøyte | Intersport | **2 800 kr** |  |  | 2 800 kr |  |
 |  | [Fischer XC Boots RC Team Skate 25/26, skøyteskisko, unisex](https://www.xxl.no/fischer-xc-boots-rc-team-skate-25-26-skoyteskisko-unisex-flerfarget/p/1242976_1_Style) | skøyte | XXL | **2 949 kr** |  |  | 2 949 kr | Flerfarget |
