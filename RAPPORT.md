@@ -1,6 +1,6 @@
-# Skipriser 2026-12-03
+# Skipriser 2026-12-04
 
-231 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
+232 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
 ## Endringer siden sist
 
@@ -52,8 +52,8 @@ _Ingen._
 |  | [Alpina Nordic CL Boots 25/26, klassisk langrennsstøvel](https://www.xxl.no/alpina-nordic-cl-boots-25-26-klassisk-langrennsstovel-svart/p/1232549_1_Style) | klassisk | XXL | **2 449 kr** |  |  | 2 449 kr | Svart |
 |  | [Madshus XC Boots Race Speed Classic, klassiskstøvel](https://www.xxl.no/madshus-xc-boots-race-speed-classic-klassiskstovel-svart/p/1190509_1_Style) | klassisk | XXL | **2 480 kr** |  |  | 2 480 kr | Svart |
 |  | [Salomon Rc9 Nocturne Prolink](https://www.sport1.no/salomon-rc9-nocturne-prolink-blackprocess-blue-herre-l41159000) | klassisk | Sport 1 | **2 499 kr** |  |  | 2 499 kr |  |
-|  | [Fischer Xc Control](https://www.sport1.no/fischer-xc-control-multicolour-unisex-s20524) | klassisk | Sport 1 | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Fischer Xc Lite](https://www.sport1.no/fischer-xc-lite-multicolour-unisex-s44521) | klassisk | Sport 1 | **2 500 kr** |  |  | 2 500 kr |  |
+|  | [Fischer Xc Control](https://www.sport1.no/fischer-xc-control-multicolour-unisex-s20524) | klassisk | Sport 1 | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Fischer Xc Control](https://www.intersport.no/fischer-xc-control-multicolour-unisex-s20524) | klassisk | Intersport | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Fischer Xc Cruiser](https://www.intersport.no/fischer-xc-cruiser-multicolour-unisex-s45225) | klassisk | Intersport | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Salomon Men's RC8 Prolink Black/Process Blue](https://www.fjellsport.no/merker/salomon/salomon-rc8-prolink-black-process-blue-223049) | klassisk | Fjellsport | **2 600 kr** |  |  | 2 600 kr | sjekk størrelse selv |
@@ -139,6 +139,7 @@ _Ingen._
 |  | [Salomon RS8 Prolink skøytestøvler skisko skøyting](https://www.intersport.no/salomon-rs8-prolink-skoytestovler-skisko-skoyting-dark-navyblackprocess-blue-herre-l47029800) | skøyte | Intersport | **4 200 kr** |  |  | 4 200 kr |  |
 |  | [Salomon Men's RS8 Prolink Dark Navy/Black/Process Blue](https://www.fjellsport.no/merker/salomon/salomon-rs8-prolink-dark-navy-black-process-blue-223079) | skøyte | Fjellsport | **4 200 kr** |  |  | 4 200 kr | sjekk størrelse selv |
 |  | [Fischer RC5 Skate](https://www.milslukern.no/fischer-52-rc5-skate-p33179/multicolour-38-v198857) | skøyte | Milslukern | **4 299 kr** |  |  | 3 224 kr | sjekk størrelse selv |
+| ★ | [Alpina Skisko FSK Rød/Sort/Hvit](https://www.fjellsport.no/merker/alpina/alpina-skisko-fsk-rod-sort-hvit-49) | skøyte | Fjellsport | **4 499 kr** |  |  | 4 499 kr | sjekk størrelse selv |
 |  | [Salomon Rs10 Ebony / White / Process Blue-X](https://www.fjellsport.no/merker/salomon/salomon-rs10-ebony-white-process-blue-x-FS556418) | skøyte | Fjellsport | **4 700 kr** |  |  | 2 699 kr | sjekk størrelse selv |
 |  | [Madshus Pulse BOA® SKATE](https://www.milslukern.no/madshus-54-pulse-boa-skate-p30301/tbd-38-v180347) | skøyte | Milslukern | **4 799 kr** |  |  | 3 599 kr | sjekk størrelse selv |
 |  | [Fischer Rc5 Skate Boa](https://www.sport1.no/fischer-rc5-skate-boa-multicolour-unisex-s15226) | skøyte | Sport 1 | **4 800 kr** |  |  | 4 800 kr |  |
