@@ -1,10 +1,13 @@
-# Skipriser 2026-12-06
+# Skipriser 2026-12-07
 
-232 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
+234 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
 ## Endringer siden sist
 
-_Ingen._
+| ★ | Produkt | Type | Butikk | Pris nå | Førpris | Rabatt | Laveste sett | Merknad |
+|---|---|---|---|---|---|---|---|---|
+|  | [Madshus XC Boots Race Speed Skate 25/26, skøytestøvel](https://www.xxl.no/madshus-xc-boots-race-speed-skate-25-26-skoytestovel-svart/p/1190507_1_Style) | skøyte | XXL | **1 139 kr** | 3 129 kr | −64 % | 1 139 kr | ned fra 3 129 kr, Svart |
+|  | [Madshus XC Boots Race Speed Classic, klassiskstøvel](https://www.xxl.no/madshus-xc-boots-race-speed-classic-klassiskstovel-svart/p/1190509_1_Style) | klassisk | XXL | **929 kr** | 2 480 kr | −63 % | 929 kr | ned fra 2 480 kr, Svart |
 
 ## Skisko, str. 45 – på tilbud nå
 
@@ -12,6 +15,8 @@ _Ingen._
 |---|---|---|---|---|---|---|---|---|
 |  | [Salomon RC10 Prolink](https://www.milslukern.no/salomon-67-rc10-prolink-p27129/black-process-blue-14-v158504) | klassisk | Milslukern | **989 kr** | 3 299 kr | −70 % | 989 kr | sjekk størrelse selv |
 | ★ | [Alpina Skisko Pro Klassisk Red/Black/White](https://www.fjellsport.no/merker/alpina/alpina-skisko-pro-klassisk-red-black-white-51) | klassisk | Fjellsport | **1 499 kr** | 4 999 kr | −70 % | 1 499 kr | sjekk størrelse selv |
+|  | [Madshus XC Boots Race Speed Skate 25/26, skøytestøvel](https://www.xxl.no/madshus-xc-boots-race-speed-skate-25-26-skoytestovel-svart/p/1190507_1_Style) | skøyte | XXL | **1 139 kr** | 3 129 kr | −64 % | 1 139 kr | Svart |
+|  | [Madshus XC Boots Race Speed Classic, klassiskstøvel](https://www.xxl.no/madshus-xc-boots-race-speed-classic-klassiskstovel-svart/p/1190509_1_Style) | klassisk | XXL | **929 kr** | 2 480 kr | −63 % | 929 kr | Svart |
 | ★ | [Atomic Pro C1 klassisk sko](https://www.milslukern.no/atomic-437-pro-c1-klassisk-sko-p27564/no-color-42-2-3-v160411) | klassisk | Milslukern | **1 199 kr** | 2 399 kr | −50 % | 1 199 kr | sjekk størrelse selv |
 |  | [Madshus XC Boots Race Pro Classic, langrennsstøvel](https://www.xxl.no/madshus-xc-boots-race-pro-classic-langrennsstovel-svart/p/1286391_1_Style) | klassisk | XXL | **1 999 kr** | 4 000 kr | −50 % | 1 999 kr | Svart |
 |  | [Salomon Rs10 Ebony / White / Process Blue-X](https://www.fjellsport.no/merker/salomon/salomon-rs10-ebony-white-process-blue-x-FS556418) | skøyte | Fjellsport | **2 349 kr** | 4 700 kr | −50 % | 2 349 kr | sjekk størrelse selv |
@@ -51,11 +56,10 @@ _Ingen._
 |  | [Fischer Xc Comfort Pro](https://www.intersport.no/fischer-xc-comfort-pro-multicolour-unisex-s20723) | klassisk | Intersport | **2 300 kr** |  |  | 2 300 kr |  |
 |  | [Fischer XC Boots XC Control 25/26, klassiske langrennsstøvler](https://www.xxl.no/fischer-xc-boots-xc-control-25-26-klassiske-langrennsstovler-flerfarget/p/1231519_1_Style) | klassisk | XXL | **2 320 kr** |  |  | 2 320 kr | Flerfarget |
 |  | [Alpina Nordic CL Boots 25/26, klassisk langrennsstøvel](https://www.xxl.no/alpina-nordic-cl-boots-25-26-klassisk-langrennsstovel-svart/p/1232549_1_Style) | klassisk | XXL | **2 449 kr** |  |  | 2 449 kr | Svart |
-|  | [Madshus XC Boots Race Speed Classic, klassiskstøvel](https://www.xxl.no/madshus-xc-boots-race-speed-classic-klassiskstovel-svart/p/1190509_1_Style) | klassisk | XXL | **2 480 kr** |  |  | 2 480 kr | Svart |
 |  | [Salomon Rc9 Nocturne Prolink](https://www.sport1.no/salomon-rc9-nocturne-prolink-blackprocess-blue-herre-l41159000) | klassisk | Sport 1 | **2 499 kr** |  |  | 2 499 kr |  |
 |  | [Salomon RC9 Nocturne Prolink langrennstøvler](https://www.intersport.no/salomon-rc9-nocturne-prolink-langrennstovler-blackprocess-blue-herre-l41159000) | klassisk | Intersport | **2 499 kr** |  |  | 2 499 kr |  |
-|  | [Fischer Xc Control](https://www.sport1.no/fischer-xc-control-multicolour-unisex-s20524) | klassisk | Sport 1 | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Fischer Xc Lite](https://www.sport1.no/fischer-xc-lite-multicolour-unisex-s44521) | klassisk | Sport 1 | **2 500 kr** |  |  | 2 500 kr |  |
+|  | [Fischer Xc Control](https://www.sport1.no/fischer-xc-control-multicolour-unisex-s20524) | klassisk | Sport 1 | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Fischer Xc Cruiser](https://www.intersport.no/fischer-xc-cruiser-multicolour-unisex-s45225) | klassisk | Intersport | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Fischer Xc Control](https://www.intersport.no/fischer-xc-control-multicolour-unisex-s20524) | klassisk | Intersport | **2 500 kr** |  |  | 2 500 kr |  |
 |  | [Salomon Men's RC8 Prolink Black/Process Blue](https://www.fjellsport.no/merker/salomon/salomon-rc8-prolink-black-process-blue-223049) | klassisk | Fjellsport | **2 600 kr** |  |  | 2 600 kr | sjekk størrelse selv |
@@ -74,6 +78,8 @@ _Ingen._
 |  | [Rossignol X-8 Classic langrennstøvler](https://www.intersport.no/rossignol-x-8-classic-langrennstovler-onecolor-unisex-rik1260) | klassisk | Intersport | **3 330 kr** |  |  | 3 330 kr |  |
 |  | [Fischer RC5 Classic langrennsko](https://www.intersport.no/fischer-rc5-classic-langrennsko-multicolour-unisex-s17023) | klassisk | Intersport | **3 400 kr** |  |  | 3 400 kr |  |
 |  | [Fischer RCS Classic](https://www.milslukern.no/fischer-52-rcs-classic-p31114/multicolour-38-v184749) | klassisk | Milslukern | **3 499 kr** |  |  | 2 624 kr | sjekk størrelse selv |
+|  | [Fischer Rcs Classic](https://www.sport1.no/fischer-rcs-classic-multicolour-alle-s16825) | klassisk | Sport 1 | **3 500 kr** |  |  | 3 500 kr |  |
+|  | [Fischer Rcs Classic](https://www.intersport.no/fischer-rcs-classic-multicolour-alle-s16825) | klassisk | Intersport | **3 500 kr** |  |  | 3 500 kr |  |
 |  | [Madshus Pulse BOA® CLASSIC](https://www.milslukern.no/madshus-54-pulse-boa-classic-p30327/tbd-38-v180442) | klassisk | Milslukern | **3 599 kr** |  |  | 2 699 kr | sjekk størrelse selv |
 | ★ | [Alpina Skisko NCL AS Sort/Hvit/Rød](https://www.fjellsport.no/merker/alpina/alpina-skisko-ncl-as-sort-hvit-rod) | klassisk | Fjellsport | **3 599 kr** |  |  | 3 599 kr | sjekk størrelse selv |
 |  | [Rossignol X-Ium Wcs Classic](https://www.sport1.no/rossignol-x-ium-wcs-classic-unisex-rin0070) | klassisk | Sport 1 | **3 750 kr** |  |  | 3 750 kr |  |
@@ -127,7 +133,6 @@ _Ingen._
 |  | [Madshus Endurace Skate](https://www.intersport.no/madshus-endurace-skate-black-unisex-n220400401) | skøyte | Intersport | **2 800 kr** |  |  | 2 800 kr |  |
 |  | [Fischer XC Boots RC Team Skate 25/26, skøyteskisko, unisex](https://www.xxl.no/fischer-xc-boots-rc-team-skate-25-26-skoyteskisko-unisex-flerfarget/p/1242976_1_Style) | skøyte | XXL | **2 949 kr** |  |  | 2 949 kr | Flerfarget |
 |  | [Alpina Nordic Skate 25/26, skøytestøvel](https://www.xxl.no/alpina-nordic-skate-25-26-skoytestovel-svart/p/1232548_1_Style) | skøyte | XXL | **3 099 kr** |  |  | 3 099 kr | Svart |
-|  | [Madshus XC Boots Race Speed Skate 25/26, skøytestøvel](https://www.xxl.no/madshus-xc-boots-race-speed-skate-25-26-skoytestovel-svart/p/1190507_1_Style) | skøyte | XXL | **3 129 kr** |  |  | 3 129 kr | Svart |
 |  | [Rossignol XC Boots X-9 Skate 25/26, skøytestøvel, unisex](https://www.xxl.no/rossignol-xc-boots-x-9-skate-25-26-skoytestovel-unisex/p/1243416_1_Style) | skøyte | XXL | **3 299 kr** |  |  | 3 299 kr |  |
 |  | [Salomon Rs8 Prolink](https://www.sport1.no/salomon-rs8-prolink-dark-navyblackprocess-blue-herre-l47029800) | skøyte | Sport 1 | **3 299 kr** |  |  | 3 299 kr |  |
 |  | [Fischer Rc3 Skate](https://www.sport1.no/fischer-rc3-skate-multicolour-unisex-s15624v) | skøyte | Sport 1 | **3 600 kr** |  |  | 3 600 kr |  |
