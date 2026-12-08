@@ -1,6 +1,6 @@
 # Skipriser
 
-Sjekker hver dag prisen på **langrennssko (str. 45)** og **langrennsstaver (157,5/160 cm)**
+Sjekker hver dag prisen på **langrennsstaver (157,5/160 cm)**
 i norske nettbutikker, til skiene Atomic Redster C2 Skin 202 cm (rød/svart).
 
 - **Se prisene:** åpne [RAPPORT.md](RAPPORT.md). Den oppdateres hver morgen.
@@ -32,7 +32,7 @@ Alt står i `config.json`:
 - `filter`: ord som utelukker produkter (skøytesko, junior, stropper osv.). `skøyt*` treffer
   alle ord som begynner på «skøyt».
 - `matcher_skiene`: merker og farger som gir ★.
-- `kilder`: kategorisidene som leses.
+- `kilder`: kategorisidene som leses. Skoene er slått av med `"aktiv": false`; fjern det for å få dem tilbake.
 
 ## Kjøre selv
 

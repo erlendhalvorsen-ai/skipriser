@@ -342,7 +342,9 @@ def main():
     forste_gang = not tilstand
 
     funnet, feil = {}, []
-    for kilde in cfg["kilder"]:
+    kilder = [k for k in cfg["kilder"] if k.get("aktiv", True)]  # "aktiv": false slår av en kilde
+    typer = [t for t in ("sko", "staver") if any(k["type"] == t for k in kilder)]
+    for kilde in kilder:
         merkelapp = f'{kilde["butikk"]} ({kilde["type"]})'
         try:
             alle = PARSERE[kilde["parser"]](kilde, profil)
@@ -397,7 +399,7 @@ def main():
     linjer += ["## Endringer siden sist", "",
                "_Første kjøring – ingen historikk å sammenligne med ennå._" if forste_gang
                else tabell([rad(p, t) for t, p in sorted(endringer, key=lambda e: -rabatt(e[1]))]), ""]
-    for type_ in ("sko", "staver"):
+    for type_ in typer:
         linjer += [f"## {navn[type_]} – på tilbud nå", "", tabell([rad(p) for p in sortert(type_, True)]), "",
                    f"## {navn[type_]} – ordinær pris", "", tabell([rad(p) for p in sortert(type_, False)]), ""]
     linjer += ["---", "«Førpris» er butikkens egen førpris og er ikke kontrollert. «Laveste sett» er laveste pris "
@@ -412,7 +414,7 @@ def main():
         if forste_gang:
             tittel = f"Skipriser: startoversikt {i_dag}"
             kropp = ["Prissjekken er i gang. Dette er de beste tilbudene akkurat nå:", ""]
-            for type_ in ("sko", "staver"):
+            for type_ in typer:
                 kropp += [f"### {navn[type_]}", "", tabell([rad(p) for p in sortert(type_, True)[:8]]), ""]
         else:
             tittel = f"Skipriser: {len(endringer)} prisfall/tilbud {i_dag}"
