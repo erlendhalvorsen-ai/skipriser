@@ -1,4 +1,4 @@
-# Skipriser 2026-12-09
+# Skipriser 2026-12-10
 
 70 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
@@ -8,7 +8,11 @@
 
 ## Endringer siden sist
 
-_Ingen._
+| ★ | Produkt | Type | Butikk | Pris nå | Førpris | Rabatt | Laveste sett | Merknad |
+|---|---|---|---|---|---|---|---|---|
+| ★ | [Swix Q5 Pole Red](https://www.fjellsport.no/merker/swix/swix-q5-pole-red-FS640382) | stav | Fjellsport | **999 kr** | 1 400 kr | −29 % | 999 kr | ned fra 1 400 kr, sjekk størrelse selv |
+|  | [One Way Premio 40](https://www.sport1.no/one-way-premio-40-multicolour-unisex-oz40024) | stav | Sport 1 | **3 840 kr** |  |  | 3 840 kr | ned fra 4 800 kr |
+|  | [One Way Premio 40](https://www.intersport.no/one-way-premio-40-multicolour-unisex-oz40024) | stav | Intersport | **3 840 kr** |  |  | 3 840 kr | ned fra 4 800 kr |
 
 ## Staver, 157,5 / 160 cm – på tilbud nå
 
@@ -19,6 +23,7 @@ _Ingen._
 |  | [Leki CC 450 Black-Yellow](https://www.fjellsport.no/merker/leki/cc-450-black-yellow-413916) | stav | Fjellsport | **869 kr** | 1 299 kr | −33 % | 869 kr | sjekk størrelse selv |
 |  | [Leki Prc 750 Black](https://www.fjellsport.no/merker/leki/leki-prc-750-black-FS764911) | stav | Fjellsport | **1 289 kr** | 1 899 kr | −32 % | 1 289 kr | sjekk størrelse selv |
 |  | [Leki PRC 750 Neonpink-Neonyellow](https://www.fjellsport.no/merker/leki/prc-750-128251-FS413915) | stav | Fjellsport | **1 329 kr** | 1 899 kr | −30 % | 1 329 kr | sjekk størrelse selv |
+| ★ | [Swix Q5 Pole Red](https://www.fjellsport.no/merker/swix/swix-q5-pole-red-FS640382) | stav | Fjellsport | **999 kr** | 1 400 kr | −29 % | 999 kr | sjekk størrelse selv |
 |  | [Swix Q2 Pole](https://www.milslukern.no/swix-29-q2-pole-p30298/white-135-v180312) | stav | Milslukern | **1 999 kr** | 2 799 kr | −29 % | 1 999 kr | sjekk størrelse selv, Hvit |
 |  | [Swix Q2 Pole](https://www.intersport.no/swix-q2-pole-white-unisex-xcq20-00) | stav | Intersport | **2 100 kr** | 2 800 kr | −25 % | 2 100 kr | medlemspris |
 |  | [Swix Q1 Pole](https://www.intersport.no/swix-q1-pole-white-unisex-xcq10-00) | stav | Intersport | **2 475 kr** | 3 300 kr | −25 % | 2 475 kr | medlemspris |
@@ -58,7 +63,6 @@ _Ingen._
 |  | [One Way Storm 6 Mag Dark](https://www.intersport.no/one-way-storm-6-mag-dark-multicolour-unisex-oz42822) | stav | Intersport | **1 350 kr** |  |  | 1 350 kr |  |
 | ★ | [Swix Q5 Pole](https://www.sport1.no/swix-q5-pole-red-unisex-xcq50-00) | stav | Sport 1 | **1 400 kr** |  |  | 1 400 kr |  |
 | ★ | [Swix Q5 Pole](https://www.intersport.no/swix-q5-pole-red-unisex-xcq50-00) | stav | Intersport | **1 400 kr** |  |  | 1 400 kr |  |
-| ★ | [Swix Q5 Pole Red](https://www.fjellsport.no/merker/swix/swix-q5-pole-red-FS640382) | stav | Fjellsport | **1 400 kr** |  |  | 1 400 kr | sjekk størrelse selv |
 |  | [Swix Q4 Pole](https://www.intersport.no/swix-q4-pole-black-unisex-xcq40-01) | stav | Intersport | **1 499 kr** |  |  | 1 499 kr |  |
 |  | [Fischer Speedpro](https://www.sport1.no/fischer-speedpro-multicolour-unisex-z42126) | stav | Sport 1 | **1 500 kr** |  |  | 1 500 kr |  |
 |  | [One Way Storm Xc Mag](https://www.sport1.no/one-way-storm-xc-mag-multicolour-unisex-oz48325) | stav | Sport 1 | **1 600 kr** |  |  | 1 600 kr |  |
@@ -84,10 +88,10 @@ _Ingen._
 |  | [Salomon S/Lab Equipe Click](https://www.sport1.no/salomon-slab-equipe-click-no-color-unisex-l49288300) | stav | Sport 1 | **3 200 kr** |  |  | 3 000 kr |  |
 |  | [One Way Storm 1](https://www.sport1.no/one-way-storm-1-multicolour-unisex-oz41024) | stav | Sport 1 | **3 300 kr** |  |  | 3 300 kr |  |
 |  | [Salomon Equipe Race Click](https://www.sport1.no/salomon-equipe-race-click-no-color-unisex-l49287800) | stav | Sport 1 | **3 300 kr** |  |  | 2 475 kr |  |
+|  | [One Way Premio 40](https://www.sport1.no/one-way-premio-40-multicolour-unisex-oz40024) | stav | Sport 1 | **3 840 kr** |  |  | 3 840 kr |  |
+|  | [One Way Premio 40](https://www.intersport.no/one-way-premio-40-multicolour-unisex-oz40024) | stav | Intersport | **3 840 kr** |  |  | 3 840 kr |  |
 |  | [Swix Triac 4.0 Aero Carbon Composite ( tidligere lengdestandard )](https://www.milslukern.no/swix-29-triac-4-0-aero-carbon-composite-tidligere-lengdestandard-p19343/nc-1350-v105988) | stav | Milslukern | **3 999 kr** |  |  | 3 999 kr | sjekk størrelse selv |
 |  | [One Way Premio 40](https://www.milslukern.no/one-way-504-premio-40-p26951/multicolour-140-v157297) | stav | Milslukern | **4 799 kr** |  |  | 4 799 kr | sjekk størrelse selv |
-|  | [One Way Premio 40](https://www.sport1.no/one-way-premio-40-multicolour-unisex-oz40024) | stav | Sport 1 | **4 800 kr** |  |  | 4 800 kr |  |
-|  | [One Way Premio 40](https://www.intersport.no/one-way-premio-40-multicolour-unisex-oz40024) | stav | Intersport | **4 800 kr** |  |  | 4 800 kr |  |
 |  | [OneWay Premio 30 MV Racing](https://www.milslukern.no/oneway-556-premio-30-mv-racing-p33154/orange-135cm-v198777) | stav | Milslukern | **4 800 kr** |  |  | 4 800 kr | sjekk størrelse selv, Oransje |
 
 ---

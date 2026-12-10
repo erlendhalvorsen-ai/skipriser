@@ -242,7 +242,7 @@
   "merke": "Leki",
   "navn": "PRC 750 Neonpink-Neonyellow",
   "pris": 1329,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/leki/prc-750-128251-FS413915"
@@ -266,7 +266,7 @@
   "merke": "Leki",
   "navn": "CC 450 Black-Yellow",
   "pris": 869,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/leki/cc-450-black-yellow-413916"
@@ -310,7 +310,7 @@
   "merke": "Leki",
   "navn": "Xta Tour Anthracite",
   "pris": 599,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/leki/leki-xta-tour-anthracite-510137"
@@ -470,7 +470,7 @@
   "merke": "Swix",
   "navn": "I2 Touring Pole White",
   "pris": 550,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/swix/swix-i2-touring-pole-white-FS640372"
@@ -494,27 +494,31 @@
   "merke": "Swix",
   "navn": "Q4 Pole Black",
   "pris": 1700,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/swix/swix-q4-pole-black-FS640381"
  },
  "Fjellsport:FS640382": {
   "butikk": "Fjellsport",
-  "forpris": null,
+  "forpris": 1400,
   "forste_sett": "2026-11-16",
   "historikk": [
    [
     "2026-11-16",
     1400
+   ],
+   [
+    "2026-12-10",
+    999
    ]
   ],
-  "laveste": 1400,
-  "laveste_dato": "2026-11-16",
+  "laveste": 999,
+  "laveste_dato": "2026-12-10",
   "merke": "Swix",
   "navn": "Q5 Pole Red",
-  "pris": 1400,
-  "sist_sett": "2026-12-09",
+  "pris": 999,
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/swix/swix-q5-pole-red-FS640382"
@@ -538,7 +542,7 @@
   "merke": "Leki",
   "navn": "XTA Track Anthracite",
   "pris": 519,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/leki/leki-xta-track-anthracite-FS689045"
@@ -562,7 +566,7 @@
   "merke": "Leki",
   "navn": "Hrc Marathon Tr Bright Red-violet-neonyellow",
   "pris": 2999,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/leki/leki-hrc-marathon-tr-bright-red-violet-neonyellow-FS748525"
@@ -582,7 +586,7 @@
   "merke": "Leki",
   "navn": "Prc 750 Black",
   "pris": 1289,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/leki/leki-prc-750-black-FS764911"
@@ -606,7 +610,7 @@
   "merke": "Swix",
   "navn": "Infinity Sonic Alu Pole Black Nocolor",
   "pris": 600,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.fjellsport.no/merker/swix/swix-infinity-sonic-alu-pole-black-nocolor-FS767082"
@@ -730,7 +734,7 @@
   "merke": "Atomic",
   "navn": "Pro Carbon Qrs",
   "pris": 2000,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/atomic-pro-carbon-qrs-grey-black-unisex-aj5005800"
@@ -750,7 +754,7 @@
   "merke": "Atomic",
   "navn": "Savor Qrs",
   "pris": 800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/atomic-savor-qrs-black-unisex-aj5005814"
@@ -770,7 +774,7 @@
   "merke": "Atomic",
   "navn": "Redster Ultra Qrs",
   "pris": 2800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/atomic-redster-ultra-qrs-red-tension-unisex-aj5005906"
@@ -1230,7 +1234,7 @@
   "merke": "Fischer",
   "navn": "Tour",
   "pris": 500,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/fischer-tour-multicolour-unisex-z43525"
@@ -1250,7 +1254,7 @@
   "merke": "Leki",
   "navn": "Cc 450",
   "pris": 1299,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/leki-cc-450-neonyellow-black-white-alle-65241801"
@@ -1270,7 +1274,7 @@
   "merke": "Leki",
   "navn": "XTA Tour langrennssstaver",
   "pris": 599,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/leki-xta-tour-langrennssstaver-blackgrey-unisex-65249131"
@@ -1370,7 +1374,7 @@
   "merke": "Mckinley",
   "navn": "Vision 6.0 langrennsstaver",
   "pris": 299,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/mckinley-vision-60-langrennsstaver-blackwhiteyellow-unisex-410414"
@@ -1383,14 +1387,18 @@
    [
     "2026-11-16",
     4800
+   ],
+   [
+    "2026-12-10",
+    3840
    ]
   ],
-  "laveste": 4800,
-  "laveste_dato": "2026-11-16",
+  "laveste": 3840,
+  "laveste_dato": "2026-12-10",
   "merke": "One Way",
   "navn": "Premio 40",
-  "pris": 4800,
-  "sist_sett": "2026-12-09",
+  "pris": 3840,
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-premio-40-multicolour-unisex-oz40024"
@@ -1410,7 +1418,7 @@
   "merke": "One Way",
   "navn": "Storm 2",
   "pris": 2500,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-storm-2-multicolour-unisex-oz41224"
@@ -1430,7 +1438,7 @@
   "merke": "One Way",
   "navn": "Storm 6 Mag Dark",
   "pris": 1350,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-storm-6-mag-dark-multicolour-unisex-oz42822"
@@ -1450,7 +1458,7 @@
   "merke": "One Way",
   "navn": "Storm 6 Dark",
   "pris": 1200,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-storm-6-dark-multicolour-unisex-oz42922"
@@ -1470,7 +1478,7 @@
   "merke": "One Way",
   "navn": "Diamond 1 Mag",
   "pris": 799,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-diamond-1-mag-multicolour-unisex-oz43021"
@@ -1494,7 +1502,7 @@
   "merke": "One Way",
   "navn": "Diamond 1 Mag",
   "pris": 799,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-diamond-1-mag-multicolour-unisex-oz43026"
@@ -1514,7 +1522,7 @@
   "merke": "One Way",
   "navn": "Diamond 1",
   "pris": 900,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-diamond-1-multicolour-unisex-oz43121"
@@ -1534,7 +1542,7 @@
   "merke": "One Way",
   "navn": "Diamond 3",
   "pris": 500,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-diamond-3-multicolour-unisex-oz43321"
@@ -1554,7 +1562,7 @@
   "merke": "One Way",
   "navn": "Storm Xc Mag",
   "pris": 1600,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-storm-xc-mag-multicolour-unisex-oz48325"
@@ -1574,7 +1582,7 @@
   "merke": "One Way",
   "navn": "Storm Pro",
   "pris": 1800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/one-way-storm-pro-multicolour-unisex-oz48521"
@@ -1726,7 +1734,7 @@
   "merke": "Swix",
   "navn": "Elite Sonic Touring langrennstav",
   "pris": 549,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-elite-sonic-touring-langrennstav-unisex-et111-01"
@@ -1746,7 +1754,7 @@
   "merke": "Swix",
   "navn": "Quantum Q2 pole",
   "pris": 2000,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-quantum-q2-pole-nocolor-unisex-rcq21-00"
@@ -1770,7 +1778,7 @@
   "merke": "Swix",
   "navn": "Q1 Pole",
   "pris": 2475,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-q1-pole-white-unisex-xcq10-00"
@@ -1794,7 +1802,7 @@
   "merke": "Swix",
   "navn": "Q2 Pole",
   "pris": 2100,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-q2-pole-white-unisex-xcq20-00"
@@ -1814,7 +1822,7 @@
   "merke": "Swix",
   "navn": "Q4 Pole",
   "pris": 1499,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-q4-pole-black-unisex-xcq40-01"
@@ -1834,7 +1842,7 @@
   "merke": "Swix",
   "navn": "Q5 Pole",
   "pris": 1400,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-q5-pole-red-unisex-xcq50-00"
@@ -1854,7 +1862,7 @@
   "merke": "Swix",
   "navn": "Q6 Pole",
   "pris": 1100,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-q6-pole-white-unisex-xcq60-00"
@@ -1878,7 +1886,7 @@
   "merke": "Swix",
   "navn": "Triac 5.0 Pole",
   "pris": 3675,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.intersport.no/swix-triac-50-pole-red-unisex-xct50-00"
@@ -1898,7 +1906,7 @@
   "merke": "Swix",
   "navn": "Quantum 1",
   "pris": 2799,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/swix-29-quantum-1-p18930/nc-1375-v102919"
@@ -1926,7 +1934,7 @@
   "merke": "Swix",
   "navn": "Quantum 2",
   "pris": 2199,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/swix-29-quantum-2-p18931/nc-1400-v102939"
@@ -1946,7 +1954,7 @@
   "merke": "Swix",
   "navn": "Triac 4.0 Aero Carbon Composite ( tidligere lengdestandard )",
   "pris": 3999,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/swix-29-triac-4-0-aero-carbon-composite-tidligere-lengdestandard-p19343/nc-1350-v105988"
@@ -2150,7 +2158,7 @@
   "merke": "Leki",
   "navn": "PRC 850",
   "pris": 1999,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/leki-268-prc-850-p26611/anthracite-135-cm-v123768"
@@ -2218,7 +2226,7 @@
   "merke": "One Way",
   "navn": "Premio 40",
   "pris": 4799,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/one-way-504-premio-40-p26951/multicolour-140-v157297"
@@ -2618,7 +2626,7 @@
   "merke": "Swix",
   "navn": "Q2 Pole",
   "pris": 1999,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/swix-29-q2-pole-p30298/white-135-v180312"
@@ -2702,7 +2710,7 @@
   "merke": "Swix",
   "navn": "Q6 Pole",
   "pris": 999,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/swix-29-q6-pole-p30501/00100-white-135-v181469"
@@ -3214,7 +3222,7 @@
   "merke": "OneWay",
   "navn": "Premio 30 MV Racing",
   "pris": 4800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.milslukern.no/oneway-556-premio-30-mv-racing-p33154/orange-135cm-v198777"
@@ -3430,7 +3438,7 @@
   "merke": "Atomic",
   "navn": "Pro Carbon Qrs",
   "pris": 2000,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/atomic-pro-carbon-qrs-grey-black-unisex-aj5005800"
@@ -3450,7 +3458,7 @@
   "merke": "Atomic",
   "navn": "Savor",
   "pris": 700,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/atomic-savor-black-unisex-aj5005802"
@@ -3470,7 +3478,7 @@
   "merke": "Atomic",
   "navn": "Savor Qrs",
   "pris": 800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/atomic-savor-qrs-black-unisex-aj5005814"
@@ -3498,7 +3506,7 @@
   "merke": "Atomic",
   "navn": "Redster Wc Qrs",
   "pris": 2800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/atomic-redster-wc-qrs-red-tension-unisex-aj5005904"
@@ -4110,7 +4118,7 @@
   "merke": "Fischer",
   "navn": "Speedpro",
   "pris": 1500,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/fischer-speedpro-multicolour-unisex-z42126"
@@ -4130,7 +4138,7 @@
   "merke": "Fischer",
   "navn": "Tour",
   "pris": 500,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/fischer-tour-multicolour-unisex-z43525"
@@ -4150,7 +4158,7 @@
   "merke": "Leki",
   "navn": "Cc 450",
   "pris": 1299,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/leki-cc-450-neonyellow-black-white-alle-65241801"
@@ -4170,7 +4178,7 @@
   "merke": "Leki",
   "navn": "XTA Tour",
   "pris": 599,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/leki-xta-tour-blackgrey-unisex-65249131"
@@ -4339,14 +4347,18 @@
    [
     "2026-11-16",
     4800
+   ],
+   [
+    "2026-12-10",
+    3840
    ]
   ],
-  "laveste": 4800,
-  "laveste_dato": "2026-11-16",
+  "laveste": 3840,
+  "laveste_dato": "2026-12-10",
   "merke": "One Way",
   "navn": "Premio 40",
-  "pris": 4800,
-  "sist_sett": "2026-12-09",
+  "pris": 3840,
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-premio-40-multicolour-unisex-oz40024"
@@ -4366,7 +4378,7 @@
   "merke": "One Way",
   "navn": "Storm 1",
   "pris": 3300,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-storm-1-multicolour-unisex-oz41024"
@@ -4386,7 +4398,7 @@
   "merke": "One Way",
   "navn": "Storm 2",
   "pris": 2500,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-storm-2-multicolour-unisex-oz41224"
@@ -4406,7 +4418,7 @@
   "merke": "One Way",
   "navn": "Storm 6 Mag Dark",
   "pris": 1350,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-storm-6-mag-dark-multicolour-unisex-oz42822"
@@ -4426,7 +4438,7 @@
   "merke": "One Way",
   "navn": "Storm 6 Dark",
   "pris": 1200,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-storm-6-dark-multicolour-unisex-oz42922"
@@ -4450,7 +4462,7 @@
   "merke": "One Way",
   "navn": "Diamond 1 Mag",
   "pris": 799,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-diamond-1-mag-multicolour-unisex-oz43021"
@@ -4470,7 +4482,7 @@
   "merke": "One Way",
   "navn": "Diamond 1 Mag",
   "pris": 799,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-diamond-1-mag-multicolour-unisex-oz43026"
@@ -4490,7 +4502,7 @@
   "merke": "One Way",
   "navn": "Diamond 1",
   "pris": 900,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-diamond-1-multicolour-unisex-oz43121"
@@ -4510,7 +4522,7 @@
   "merke": "One Way",
   "navn": "Diamond 3",
   "pris": 500,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-diamond-3-multicolour-unisex-oz43321"
@@ -4530,7 +4542,7 @@
   "merke": "One Way",
   "navn": "Storm Xc Mag",
   "pris": 1600,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-storm-xc-mag-multicolour-unisex-oz48325"
@@ -4550,7 +4562,7 @@
   "merke": "One Way",
   "navn": "Storm Pro",
   "pris": 1800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/one-way-storm-pro-multicolour-unisex-oz48521"
@@ -4706,7 +4718,7 @@
   "merke": "Salomon",
   "navn": "Equipe Race Click",
   "pris": 3300,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/salomon-equipe-race-click-no-color-unisex-l49287800"
@@ -4734,7 +4746,7 @@
   "merke": "Salomon",
   "navn": "Equipe Pro Click",
   "pris": 2400,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/salomon-equipe-pro-click-no-color-unisex-l49288000"
@@ -4762,7 +4774,7 @@
   "merke": "Salomon",
   "navn": "S/Lab Equipe Click",
   "pris": 3200,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/salomon-slab-equipe-click-no-color-unisex-l49288300"
@@ -4782,7 +4794,7 @@
   "merke": "Swix",
   "navn": "Elite, Sonic Touring",
   "pris": 549,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/swix-elite-sonic-touring-unisex-et111-01"
@@ -4810,7 +4822,7 @@
   "merke": "Swix",
   "navn": "Quantum Q2 pole",
   "pris": 2000,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/swix-quantum-q2-pole-nocolor-unisex-rcq21-00"
@@ -4838,7 +4850,7 @@
   "merke": "Swix",
   "navn": "Q1 Pole",
   "pris": 2640,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/swix-q1-pole-white-unisex-xcq10-00"
@@ -4866,7 +4878,7 @@
   "merke": "Swix",
   "navn": "Q2 Pole",
   "pris": 2800,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/swix-q2-pole-white-unisex-xcq20-00"
@@ -4886,7 +4898,7 @@
   "merke": "Swix",
   "navn": "Q5 Pole",
   "pris": 1400,
-  "sist_sett": "2026-12-09",
+  "sist_sett": "2026-12-10",
   "type": "staver",
   "undertype": null,
   "url": "https://www.sport1.no/swix-q5-pole-red-unisex-xcq50-00"
