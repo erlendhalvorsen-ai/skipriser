@@ -1,4 +1,4 @@
-# Skipriser 2026-12-17
+# Skipriser 2026-12-18
 
 71 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
