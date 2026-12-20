@@ -1,6 +1,6 @@
-# Skipriser 2026-12-19
+# Skipriser 2026-12-20
 
-71 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
+70 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
 **Butikker som feilet i dag:**
 
@@ -58,7 +58,6 @@ _Ingen._
 | ★ | [Swix Q5 Pole](https://www.intersport.no/swix-q5-pole-red-unisex-xcq50-00) | stav | Intersport | **1 400 kr** |  |  | 1 400 kr |  |
 |  | [Swix Q4 Pole](https://www.intersport.no/swix-q4-pole-black-unisex-xcq40-01) | stav | Intersport | **1 499 kr** |  |  | 1 499 kr |  |
 |  | [Fischer Speedpro](https://www.sport1.no/fischer-speedpro-multicolour-unisex-z42126) | stav | Sport 1 | **1 500 kr** |  |  | 1 500 kr |  |
-|  | [Fischer Speedpro](https://www.intersport.no/fischer-speedpro-multicolour-unisex-z42126) | stav | Intersport | **1 500 kr** |  |  | 1 500 kr |  |
 |  | [One Way Storm Xc Mag](https://www.sport1.no/one-way-storm-xc-mag-multicolour-unisex-oz48325) | stav | Sport 1 | **1 600 kr** |  |  | 1 600 kr |  |
 |  | [One Way Storm Xc Mag](https://www.intersport.no/one-way-storm-xc-mag-multicolour-unisex-oz48325) | stav | Intersport | **1 600 kr** |  |  | 1 600 kr |  |
 |  | [Swix Q4 Pole Black](https://www.fjellsport.no/merker/swix/swix-q4-pole-black-FS640381) | stav | Fjellsport | **1 700 kr** |  |  | 1 189 kr | sjekk størrelse selv |
