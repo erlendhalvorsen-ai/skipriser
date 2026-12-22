@@ -1,4 +1,4 @@
-# Skipriser 2026-12-21
+# Skipriser 2026-12-22
 
 71 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
@@ -42,7 +42,6 @@ _Ingen._
 |  | [One Way Diamond 1 Mag](https://www.sport1.no/one-way-diamond-1-mag-multicolour-unisex-oz43021) | stav | Sport 1 | **799 kr** |  |  | 799 kr |  |
 |  | [One Way Diamond 1 Mag](https://www.intersport.no/one-way-diamond-1-mag-multicolour-unisex-oz43026) | stav | Intersport | **799 kr** |  |  | 799 kr |  |
 |  | [One Way Diamond 1 Mag](https://www.intersport.no/one-way-diamond-1-mag-multicolour-unisex-oz43021) | stav | Intersport | **799 kr** |  |  | 799 kr |  |
-|  | [Swix Dynamic D3 pole](https://www.milslukern.no/swix-29-dynamic-d3-pole-p25010/ass-160-v141725) | stav | Milslukern | **799 kr** |  |  | 799 kr | sjekk størrelse selv |
 | ★ | [Atomic Savor Qrs](https://www.sport1.no/atomic-savor-qrs-black-unisex-aj5005814) | stav | Sport 1 | **800 kr** |  |  | 800 kr |  |
 | ★ | [Atomic Savor Qrs](https://www.intersport.no/atomic-savor-qrs-black-unisex-aj5005814) | stav | Intersport | **800 kr** |  |  | 800 kr |  |
 |  | [One Way Diamond 1](https://www.sport1.no/one-way-diamond-1-multicolour-unisex-oz43121) | stav | Sport 1 | **900 kr** |  |  | 900 kr |  |
@@ -64,6 +63,7 @@ _Ingen._
 |  | [Swix Q4 Pole Black](https://www.fjellsport.no/merker/swix/swix-q4-pole-black-FS640381) | stav | Fjellsport | **1 700 kr** |  |  | 1 189 kr | sjekk størrelse selv |
 |  | [One Way Storm Pro](https://www.sport1.no/one-way-storm-pro-multicolour-unisex-oz48521) | stav | Sport 1 | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [One Way Storm Pro](https://www.intersport.no/one-way-storm-pro-multicolour-unisex-oz48521) | stav | Intersport | **1 800 kr** |  |  | 1 800 kr |  |
+|  | [One Way Storm Pro](https://www.milslukern.no/one-way-504-storm-pro-p33516/multicolour-135-v200349) | stav | Milslukern | **1 849 kr** |  |  | 1 849 kr | sjekk størrelse selv |
 |  | [Leki PRC 850](https://www.milslukern.no/leki-268-prc-850-p26611/anthracite-135-cm-v123768) | stav | Milslukern | **1 999 kr** |  |  | 1 999 kr | sjekk størrelse selv |
 |  | [Swix Quantum Q2 pole](https://www.sport1.no/swix-quantum-q2-pole-nocolor-unisex-rcq21-00) | stav | Sport 1 | **2 000 kr** |  |  | 999 kr |  |
 | ★ | [Atomic Pro Carbon Qrs](https://www.sport1.no/atomic-pro-carbon-qrs-grey-black-unisex-aj5005800) | stav | Sport 1 | **2 000 kr** |  |  | 2 000 kr |  |
