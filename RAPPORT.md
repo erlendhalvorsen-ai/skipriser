@@ -1,4 +1,4 @@
-# Skipriser 2026-12-22
+# Skipriser 2026-12-23
 
 71 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
@@ -20,7 +20,7 @@ _Ingen._
 |  | [Leki Prc 750 Black](https://www.fjellsport.no/merker/leki/leki-prc-750-black-FS764911) | stav | Fjellsport | **1 289 kr** | 1 899 kr | −32 % | 1 289 kr | sjekk størrelse selv |
 |  | [Leki PRC 750 Neonpink-Neonyellow](https://www.fjellsport.no/merker/leki/prc-750-128251-FS413915) | stav | Fjellsport | **1 329 kr** | 1 899 kr | −30 % | 1 329 kr | sjekk størrelse selv |
 | ★ | [Swix Q5 Pole Red](https://www.fjellsport.no/merker/swix/swix-q5-pole-red-FS640382) | stav | Fjellsport | **999 kr** | 1 400 kr | −29 % | 999 kr | sjekk størrelse selv |
-|  | [Swix Q2 Pole](https://www.milslukern.no/swix-29-q2-pole-p30298/white-135-v180312) | stav | Milslukern | **1 999 kr** | 2 799 kr | −29 % | 1 999 kr | sjekk størrelse selv, Hvit |
+|  | [Swix Q2 Pole](https://www.milslukern.no/swix-29-q2-pole-p30298/white-1375-v182296) | stav | Milslukern | **1 999 kr** | 2 799 kr | −29 % | 1 999 kr | sjekk størrelse selv |
 
 ## Staver, 157,5 / 160 cm – ordinær pris
 
