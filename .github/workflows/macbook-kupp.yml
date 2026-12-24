@@ -1,0 +1,90 @@
+name: MacBook-kupp
+
+on:
+  schedule:
+    - cron: "11,41 * * * *"   # reserve; GitHub kan forsinke planlagte jobber i timevis
+  workflow_dispatch:           # brukes av vekker.gs, og for å starte for hånd
+    inputs:
+      test_varsel:
+        description: Send bare en testmelding
+        type: boolean
+        default: false
+  pull_request:
+    paths: ["macbook/**", ".github/workflows/macbook-kupp.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults: { run: { working-directory: macbook } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt pytest
+      - run: python -m pytest -q
+
+  kjor:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: macbook-kupp
+    permissions:
+      contents: write          # lagrer kryptert tilstand på grenen kupp-data
+    env:
+      EPOST_BRUKER: ${{ secrets.EPOST_BRUKER }}
+      EPOST_PASSORD: ${{ secrets.EPOST_PASSORD }}
+      KUPP_PASSORD: ${{ secrets.KUPP_PASSORD }}
+      VARSEL_EPOST: ${{ secrets.VARSEL_EPOST }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+    steps:
+      - id: klar
+        run: |
+          if [ -z "$EPOST_BRUKER" ] || [ -z "$EPOST_PASSORD" ] || [ -z "$KUPP_PASSORD" ]; then
+            echo "::notice::Ikke satt opp ennå. Legg inn hemmelighetene, se macbook/README.md."
+          else
+            echo "ja=1" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.klar.outputs.ja
+        uses: actions/checkout@v4
+      - if: steps.klar.outputs.ja
+        uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: macbook/requirements.txt }
+      - if: steps.klar.outputs.ja
+        run: pip install -q -r macbook/requirements.txt
+      - if: steps.klar.outputs.ja && inputs.test_varsel
+        working-directory: macbook
+        run: python -m kupp test-varsel
+      - if: steps.klar.outputs.ja && !inputs.test_varsel
+        name: Hent tilstand
+        run: |
+          kode=0; git ls-remote --exit-code --heads origin kupp-data > /dev/null || kode=$?
+          if [ "$kode" = 0 ]; then
+            git fetch --depth 1 origin kupp-data
+            git worktree add -B kupp-data macbook/tilstand FETCH_HEAD
+          elif [ "$kode" = 2 ]; then     # grenen finnes ikke: første kjøring
+            git worktree add --detach macbook/tilstand
+            cd macbook/tilstand && git checkout -q --orphan kupp-data && git rm -rfq . && touch .nojekyll
+          else
+            echo "::error::Klarte ikke å sjekke tilstandsgrenen"; exit 1
+          fi
+      - if: steps.klar.outputs.ja && !inputs.test_varsel
+        id: runde
+        name: Les, vurder og varsle
+        working-directory: macbook
+        run: python -m kupp kjor --kryptert
+      - if: always() && (steps.runde.outcome == 'success' || steps.runde.outcome == 'failure')
+        name: Lagre tilstand
+        working-directory: macbook/tilstand
+        run: |
+          test ! -e kupp.db           # den ukrypterte databasen skal aldri lagres
+          git config user.name "macbook-kupp"
+          git config user.email "actions@users.noreply.github.com"
+          git add .nojekyll index.html kupp.db.kryptert
+          git diff --cached --quiet || { git commit -qm "Oppdater tilstand"; git push origin HEAD:kupp-data; }

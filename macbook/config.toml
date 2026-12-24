@@ -1,0 +1,51 @@
+# Alle kriterier. Endre et tall, lagre (commit), og neste kjøring bruker det nye.
+
+[epost]
+server = "imap.gmail.com"
+mappe = "FINN"              # etiketten/mappen FINN-varslene havner i
+dager_tilbake = 14          # hvor gamle e-poster som leses
+avsendere = ["finn.no"]     # godtatte domener. Din egen adresse godtas også.
+varsle_stille_dager = 7     # si fra hvis det ikke har kommet FINN-e-post på så lenge (0 = av)
+
+[makspris]                  # kr, inkludert kjent frakt og gebyr
+M1 = 5000
+M2 = 7000
+M3 = 8000
+M4 = 9000
+M5 = 11000
+NEO = 4500                  # MacBook Neo (8 GB RAM): bare når prisen er svært god. Ny koster den ca. 8 200-9 000 kr (des. 2026)
+
+[krav]
+min_ram = 16
+min_ram_neo = 8             # Neo finnes bare med 8 GB. Sett til 16 for å slå av Neo.
+min_ssd = 256
+kun_trygg_frakt_utenfor_omradet = true  # avvis annonser utenfor Oslo/Akershus som sier «kun henting»
+
+[varsel]
+min_score = 55
+min_score_neo = 45          # lavere, fordi Neo alltid taper maskinvarepoeng. Prisgrensen er det strenge kravet.
+varsle_ufullstendige = true # varsle som «MULIG KUPP» når f.eks. RAM ikke er oppgitt
+prisfall_kr = 300           # nytt varsel krever at prisen faller minst så mye ...
+prisfall_prosent = 5        # ... og minst så mange prosent siden forrige varsel
+maks_per_kjoring = 10
+maks_alder_dager = 3        # ikke varsle om annonser som sist ble sett for lenger siden
+
+[marked]
+min_annonser = 5            # så mange lignende annonser må til før medianen brukes
+min_salg = 3                # så mange bekreftede salg (salgspriser.csv) før de brukes
+dager = 120
+mistenkelig_andel = 0.45    # under denne andelen av referanseprisen = rødt flagg
+
+[marked.tilstand_faktor]    # antatt prisnivå etter tilstand; egne anslag, juster gjerne
+"helt ny" = 1.10
+"som ny" = 1.05
+"pent brukt" = 1.00
+"godt brukt" = 0.92
+
+[poeng]                     # maks poeng per del, summen skal være 100
+pris = 40
+maskinvare = 20
+tilstand = 15
+batteri = 10
+dokumentasjon = 10
+risiko = 5

@@ -51,3 +51,7 @@ med halvannet sekunds pause mellom hvert oppslag (ca. 25 oppslag per dag).
 - Bygger en butikk om nettsiden sin, slutter den butikken å virke. Da står den under
   «Butikker som feilet i dag» øverst i rapporten.
 - Bindingen må være NNN, Prolink eller Turnamic (de passer om hverandre). SNS-sko er filtrert bort.
+
+## Også i dette repoet
+
+[macbook/](macbook/README.md) varsler om gode kjøp på brukte MacBook Air, ut fra FINNs e-postvarsler.
