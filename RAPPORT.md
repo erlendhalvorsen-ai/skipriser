@@ -1,4 +1,4 @@
-# Skipriser 2026-12-28
+# Skipriser 2026-12-29
 
 71 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
@@ -17,7 +17,6 @@ _Ingen._
 |  | [Mckinley Vision 6.0 langrennsstaver](https://www.intersport.no/mckinley-vision-60-langrennsstaver-blackwhiteyellow-unisex-410414) | stav | Intersport | **299 kr** | 799 kr | −63 % | 299 kr |  |
 |  | [Leki XTA Track Anthracite](https://www.fjellsport.no/merker/leki/leki-xta-track-anthracite-FS689045) | stav | Fjellsport | **519 kr** | 799 kr | −35 % | 519 kr | sjekk størrelse selv |
 |  | [Leki CC 450 Black-Yellow](https://www.fjellsport.no/merker/leki/cc-450-black-yellow-413916) | stav | Fjellsport | **869 kr** | 1 299 kr | −33 % | 869 kr | sjekk størrelse selv |
-|  | [Leki Prc 750 Black](https://www.fjellsport.no/merker/leki/leki-prc-750-black-FS764911) | stav | Fjellsport | **1 289 kr** | 1 899 kr | −32 % | 1 289 kr | sjekk størrelse selv |
 |  | [Leki PRC 750 Neonpink-Neonyellow](https://www.fjellsport.no/merker/leki/prc-750-128251-FS413915) | stav | Fjellsport | **1 329 kr** | 1 899 kr | −30 % | 1 329 kr | sjekk størrelse selv |
 | ★ | [Swix Q5 Pole Red](https://www.fjellsport.no/merker/swix/swix-q5-pole-red-FS640382) | stav | Fjellsport | **999 kr** | 1 400 kr | −29 % | 999 kr | sjekk størrelse selv |
 |  | [Swix Q2 Pole](https://www.milslukern.no/swix-29-q2-pole-p30298/white-1375-v182296) | stav | Milslukern | **1 999 kr** | 2 799 kr | −29 % | 1 999 kr | sjekk størrelse selv |
@@ -64,6 +63,7 @@ _Ingen._
 |  | [One Way Storm Pro](https://www.sport1.no/one-way-storm-pro-multicolour-unisex-oz48521) | stav | Sport 1 | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [One Way Storm Pro](https://www.intersport.no/one-way-storm-pro-multicolour-unisex-oz48521) | stav | Intersport | **1 800 kr** |  |  | 1 800 kr |  |
 |  | [One Way Storm Pro](https://www.milslukern.no/one-way-504-storm-pro-p33516/multicolour-135-v200349) | stav | Milslukern | **1 849 kr** |  |  | 1 849 kr | sjekk størrelse selv |
+|  | [Leki Prc 750 Black](https://www.fjellsport.no/merker/leki/leki-prc-750-black-FS764911) | stav | Fjellsport | **1 899 kr** |  |  | 1 289 kr | sjekk størrelse selv |
 |  | [Leki PRC 850](https://www.milslukern.no/leki-268-prc-850-p26611/anthracite-135-cm-v123768) | stav | Milslukern | **1 999 kr** |  |  | 1 999 kr | sjekk størrelse selv |
 |  | [Swix Quantum Q2 pole](https://www.sport1.no/swix-quantum-q2-pole-nocolor-unisex-rcq21-00) | stav | Sport 1 | **2 000 kr** |  |  | 999 kr |  |
 | ★ | [Atomic Pro Carbon Qrs](https://www.sport1.no/atomic-pro-carbon-qrs-grey-black-unisex-aj5005800) | stav | Sport 1 | **2 000 kr** |  |  | 2 000 kr |  |
