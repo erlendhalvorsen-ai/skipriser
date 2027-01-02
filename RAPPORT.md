@@ -1,4 +1,4 @@
-# Skipriser 2027-01-01
+# Skipriser 2027-01-02
 
 71 aktuelle produkter funnet. ★ = passer til skiene (Atomic Redster C2 Skin, rød/svart: Atomic eller rødt).
 
@@ -37,8 +37,8 @@ _Ingen._
 |  | [Leki Xta Tour Anthracite](https://www.fjellsport.no/merker/leki/leki-xta-tour-anthracite-510137) | stav | Fjellsport | **599 kr** |  |  | 399 kr | sjekk størrelse selv |
 |  | [Swix Infinity Sonic Alu Pole Black Nocolor](https://www.fjellsport.no/merker/swix/swix-infinity-sonic-alu-pole-black-nocolor-FS767082) | stav | Fjellsport | **600 kr** |  |  | 359 kr | sjekk størrelse selv |
 | ★ | [Atomic Savor](https://www.sport1.no/atomic-savor-black-unisex-aj5005802) | stav | Sport 1 | **700 kr** |  |  | 700 kr |  |
-|  | [One Way Diamond 1 Mag](https://www.sport1.no/one-way-diamond-1-mag-multicolour-unisex-oz43021) | stav | Sport 1 | **799 kr** |  |  | 799 kr |  |
 |  | [One Way Diamond 1 Mag](https://www.sport1.no/one-way-diamond-1-mag-multicolour-unisex-oz43026) | stav | Sport 1 | **799 kr** |  |  | 799 kr |  |
+|  | [One Way Diamond 1 Mag](https://www.sport1.no/one-way-diamond-1-mag-multicolour-unisex-oz43021) | stav | Sport 1 | **799 kr** |  |  | 799 kr |  |
 |  | [One Way Diamond 1 Mag](https://www.intersport.no/one-way-diamond-1-mag-multicolour-unisex-oz43026) | stav | Intersport | **799 kr** |  |  | 799 kr |  |
 |  | [One Way Diamond 1 Mag](https://www.intersport.no/one-way-diamond-1-mag-multicolour-unisex-oz43021) | stav | Intersport | **799 kr** |  |  | 799 kr |  |
 | ★ | [Atomic Savor Qrs](https://www.sport1.no/atomic-savor-qrs-black-unisex-aj5005814) | stav | Sport 1 | **800 kr** |  |  | 800 kr |  |
